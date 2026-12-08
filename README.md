@@ -67,9 +67,10 @@
       <img src="https://geps.dev/progress/100?successColor=00ff00" width="100%" />
       <p><b>French Proficiency: DELF B2</b></p>
       <img src="https://geps.dev/progress/100?successColor=00ff00" width="100%" />
-      <p><b>Microsoft DP-600: Fabric Analytics Engineer Associate</b> ✅</p>
+      <p><a href="https://learn.microsoft.com/api/credentials/share/fr-fr/MohamedGaithBASLY-4589/4836E950DFF61900"><b>Microsoft DP-600: Fabric Analytics Engineer Associate</b></a> ✅</p>
       <img src="https://geps.dev/progress/100?successColor=00ff00" width="100%" />
-      <p align="right"><small>Certification earned · Fabric Exam Prep @ Coursera (100%)</small></p>
+      <p align="right"><small>Certified Aug 2026 · Fabric Exam Prep @ Coursera (100%)</small></p>
+      <a href="https://learn.microsoft.com/api/credentials/share/fr-fr/MohamedGaithBASLY-4589/4836E950DFF61900"><img src="https://img.shields.io/badge/Verify_on-Microsoft_Learn-0078D4?style=flat-square&logo=microsoft&logoColor=white" /></a>
     </td>
   </tr>
 </table>
