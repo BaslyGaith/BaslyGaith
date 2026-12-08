@@ -28,6 +28,7 @@
         <li><b>Pipeline Architecture:</b> Design of scalable, fault-tolerant ingestion layers.</li>
         <li><b>Database Mastery:</b> Optimization of Oracle, SQL Server, and PostgreSQL environments.</li>
         <li><b>BI Ecosystems:</b> Implementation of advanced DAX and Data Modeling in Power BI.</li>
+        <li><b>Microsoft Fabric (DP-600 certified):</b> Lakehouse & Warehouse design, Dataflows Gen2 / Data Factory pipelines, semantic models and Direct Lake reporting on OneLake.</li>
         <li><b>Automation:</b> Development of Selenium-based robots for complex data extraction.</li>
       </ul>
       <br/>
@@ -36,6 +37,7 @@
         <li><b>SOC / SIEM:</b> Continuous monitoring and forensic analysis of security threats.</li>
         <li><b>Identity Security:</b> Azure AD / Entra ID governance and access control.</li>
         <li><b>Automation:</b> Python-driven security auditing and automated reporting tools.</li>
+        <li><b>SOC Automation:</b> Alert triage across Datadog, Nagios, CrowdStrike Falcon and Microsoft Defender, with Jira ticketing and automated evidence capture.</li>
         <li><b>Compliance:</b> Aligning data practices with international security standards.</li>
       </ul>
     </td>
@@ -45,6 +47,10 @@
         <img src="https://skillicons.dev/icons?i=python,sql,java,js,angular,nextjs,tailwind,react,oracle,git,github,powershell,linux,azure,docker" /><br/>
         <img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" height="25px"/>
         <img src="https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=tableau&logoColor=white" height="25px"/>
+        <img src="https://img.shields.io/badge/Microsoft_Fabric-0078D4?style=for-the-badge&logo=microsoft&logoColor=white" height="25px"/>
+        <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" height="25px"/>
+        <img src="https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge&logo=playwright&logoColor=white" height="25px"/>
+        <img src="https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=jira&logoColor=white" height="25px"/>
       </p>
       <br/>
       <h3>🏗️ Architecture Domains</h3>
@@ -61,9 +67,9 @@
       <img src="https://geps.dev/progress/100?successColor=00ff00" width="100%" />
       <p><b>French Proficiency: DELF B2</b></p>
       <img src="https://geps.dev/progress/100?successColor=00ff00" width="100%" />
-      <p><b>Microsoft DP-600: Fabric Analytics Engineer</b></p>
-      <img src="https://geps.dev/progress/85?warningColor=ffcc00" width="100%" />
-      <p align="right"><small>Fabric Exam Prep @ Coursera (85%)</small></p>
+      <p><b>Microsoft DP-600: Fabric Analytics Engineer Associate</b> ✅</p>
+      <img src="https://geps.dev/progress/100?successColor=00ff00" width="100%" />
+      <p align="right"><small>Certification earned · Fabric Exam Prep @ Coursera (100%)</small></p>
     </td>
   </tr>
 </table>
@@ -90,6 +96,27 @@
       <img src="https://img.shields.io/badge/Security_SOC-red?style=for-the-badge&logo=fortinet&logoColor=white"/><br/>
       <b>Automated Monitoring</b><br/>
       <i>Log analysis engines and<br/>Python-based alert systems.</i>
+    </td>
+  </tr>
+  <tr>
+    <td width="33%" align="center">
+      <a href="https://github.com/BaslyGaith/soc-automation-projects">
+        <img src="https://img.shields.io/badge/AutoSOC_User-1F2937?style=for-the-badge&logo=python&logoColor=white"/>
+      </a><br/>
+      <a href="https://github.com/BaslyGaith/soc-automation-projects"><b>SOC Alert Automation</b></a><br/>
+      <i>Alert triage, screenshots, Jira tickets<br/>& team notifications, 24/7.</i>
+    </td>
+    <td width="33%" align="center">
+      <a href="https://github.com/BaslyGaith/soc-automation-projects">
+        <img src="https://img.shields.io/badge/AutoRapport-1F2937?style=for-the-badge&logo=jira&logoColor=white"/>
+      </a><br/>
+      <a href="https://github.com/BaslyGaith/soc-automation-projects"><b>Incident Reporting</b></a><br/>
+      <i>Daily, weekly & yearly incident<br/>reports generated from Jira.</i>
+    </td>
+    <td width="33%" align="center">
+      <img src="https://img.shields.io/badge/Microsoft_Fabric-0078D4?style=for-the-badge&logo=microsoft&logoColor=white"/><br/>
+      <b>Fabric Analytics</b><br/>
+      <i>DP-600 certified: Lakehouse, pipelines<br/>& semantic models on OneLake.</i>
     </td>
   </tr>
 </table>
