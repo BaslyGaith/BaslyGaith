@@ -1,147 +1,102 @@
 <div align="center">
 
-# Mohamed Gaith Basly
-### **Information Systems Engineer | Data Intelligence & Cyber-Resilience**
-*"Architecting secure data ecosystems and intelligent analytics solutions"*
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,100:0078D4&height=170&section=header&text=Mohamed%20Gaith%20Basly&fontSize=40&fontColor=ffffff&fontAlignY=38&desc=Information%20Systems%20Engineer%20%C2%B7%20SOC%20Automation%20%C2%B7%20Data%20%26%20Analytics&descSize=16&descAlignY=60" width="100%" />
 
-<br/>
+*Turning security alerts and business data into reliable, automated decisions.*
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mohamed-gaith-basly/fr/)
-[![Email](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mohamedgaithb@gmail.com)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mohamedgaithb@gmail.com)
+[![Microsoft Learn](https://img.shields.io/badge/DP--600_Certified-0078D4?style=for-the-badge&logo=microsoft&logoColor=white)](https://learn.microsoft.com/api/credentials/share/fr-fr/MohamedGaithBASLY-4589/4836E950DFF61900)
 
 </div>
 
 ---
 
-<table border="0">
+## About me
+
+- **Information Systems Engineer at VERMEG**, working where **Security Operations (SOC)** meets **Data & Analytics**.
+- I build the tools I need on shift: **AutoSOC User** triages monitoring alerts 24/7 (Datadog, Nagios, CrowdStrike Falcon, Microsoft Defender), captures the evidence, updates Jira and notifies the right team.
+- On the data side: **Power BI** modelling and DAX, **Microsoft Fabric** (Lakehouse, pipelines, semantic models) and SQL on Oracle, SQL Server and PostgreSQL.
+- Certified **Microsoft PL-300** and **DP-600**, French **DELF B2**.
+
+---
+
+## Featured work
+
+<table>
   <tr>
-    <td width="60%" valign="top">
-      <h3>🚀 Engineering Profile</h3>
-      <ul>
-        <li><b>Information Systems Engineer</b> at VERMEG, focused on the convergence of <b>Data Architecture</b> and <b>Enterprise Security</b>.</li>
-        <li>Specialized in building <b>secure-by-design</b> data pipelines and high-resilience analytics platforms.</li>
-        <li>Bridging the gap between <b>Deep Analytics (BI)</b> and <b>Security Operations (SOC)</b>.</li>
-      </ul>
-      <br/>
-      <h3>📊 Advanced Data Engineering</h3>
-      <ul>
-        <li><b>Pipeline Architecture:</b> Design of scalable, fault-tolerant ingestion layers.</li>
-        <li><b>Database Mastery:</b> Optimization of Oracle, SQL Server, and PostgreSQL environments.</li>
-        <li><b>BI Ecosystems:</b> Implementation of advanced DAX and Data Modeling in Power BI.</li>
-        <li><b>Microsoft Fabric (DP-600 certified):</b> Lakehouse & Warehouse design, Dataflows Gen2 / Data Factory pipelines, semantic models and Direct Lake reporting on OneLake.</li>
-        <li><b>Automation:</b> Development of Selenium-based robots for complex data extraction.</li>
-      </ul>
-      <br/>
-      <h3>🛡️ Cybersecurity & Resilience</h3>
-      <ul>
-        <li><b>SOC / SIEM:</b> Continuous monitoring and forensic analysis of security threats.</li>
-        <li><b>Identity Security:</b> Azure AD / Entra ID governance and access control.</li>
-        <li><b>Automation:</b> Python-driven security auditing and automated reporting tools.</li>
-        <li><b>SOC Automation:</b> Alert triage across Datadog, Nagios, CrowdStrike Falcon and Microsoft Defender, with Jira ticketing and automated evidence capture.</li>
-        <li><b>Compliance:</b> Aligning data practices with international security standards.</li>
-      </ul>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/BaslyGaith/soc-automation-projects">AutoSOC User</a></h3>
+      <p>SOC assistant for 24/7 alert handling: reads alert emails, sets P1/P2, takes Datadog and Nagios screenshots, pings hosts, creates and comments Jira tickets, and sends or drafts the notification email. Semi-automatic and automatic modes, Teams approvals from the phone.</p>
+      <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
+      <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" />
+      <img src="https://img.shields.io/badge/Playwright-2EAD33?style=flat-square&logo=playwright&logoColor=white" />
+      <img src="https://img.shields.io/badge/Jira_API-0052CC?style=flat-square&logo=jira&logoColor=white" />
+      <img src="https://img.shields.io/badge/Power_Automate-0066FF?style=flat-square&logo=powerautomate&logoColor=white" />
     </td>
-    <td width="40%" valign="top">
-      <h3>💻 Core Tech Stack</h3>
-      <p align="left">
-        <img src="https://skillicons.dev/icons?i=python,sql,java,js,angular,nextjs,tailwind,react,oracle,git,github,powershell,linux,azure,docker" /><br/>
-        <img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" height="25px"/>
-        <img src="https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=tableau&logoColor=white" height="25px"/>
-        <img src="https://img.shields.io/badge/Microsoft_Fabric-0078D4?style=for-the-badge&logo=microsoft&logoColor=white" height="25px"/>
-        <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" height="25px"/>
-        <img src="https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge&logo=playwright&logoColor=white" height="25px"/>
-        <img src="https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=jira&logoColor=white" height="25px"/>
-      </p>
-      <br/>
-      <h3>🏗️ Architecture Domains</h3>
-      <ul>
-        <li>⚡ <b>ETL & Data Integration</b></li>
-        <li>🏗️ <b>Data Modeling & Warehousing</b></li>
-        <li>🔌 <b>Secure REST API Design</b></li>
-        <li>🤖 <b>Process Automation (RPA/Scripts)</b></li>
-        <li>🛡️ <b>System Security Hardening</b></li>
-      </ul>
-      <br/>
-      <h3>🎓 Certifications & Achievements</h3>
-      <p><b>Microsoft PL-300: Data Analyst Associate</b></p>
-      <img src="https://geps.dev/progress/100?successColor=00ff00" width="100%" />
-      <p><b>French Proficiency: DELF B2</b></p>
-      <img src="https://geps.dev/progress/100?successColor=00ff00" width="100%" />
-      <p><a href="https://learn.microsoft.com/api/credentials/share/fr-fr/MohamedGaithBASLY-4589/4836E950DFF61900"><b>Microsoft DP-600: Fabric Analytics Engineer Associate</b></a> ✅</p>
-      <img src="https://geps.dev/progress/100?successColor=00ff00" width="100%" />
-      <p align="right"><small>Certified Aug 2026 · Fabric Exam Prep @ Coursera (100%)</small></p>
-      <a href="https://learn.microsoft.com/api/credentials/share/fr-fr/MohamedGaithBASLY-4589/4836E950DFF61900"><img src="https://img.shields.io/badge/Verify_on-Microsoft_Learn-0078D4?style=flat-square&logo=microsoft&logoColor=white" /></a>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/BaslyGaith/soc-automation-projects">AutoRapport</a></h3>
+      <p>Daily, weekly and yearly incident reports generated from Jira: outages per client and their duration, prepared as Outlook drafts for review.</p>
+      <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
+      <img src="https://img.shields.io/badge/Jira_API-0052CC?style=flat-square&logo=jira&logoColor=white" />
+      <img src="https://img.shields.io/badge/Outlook-0078D4?style=flat-square&logo=microsoftoutlook&logoColor=white" />
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://www.entreprisesolacouverture.fr">Entreprise SOLA website</a></h3>
+      <p>Production website for a roofing company: Next.js 15 with server-side rendering, SEO and lead capture. <a href="https://github.com/BaslyGaith/website-sola-entrepris">Source</a></p>
+      <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" />
+      <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
+      <img src="https://img.shields.io/badge/Tailwind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" />
+    </td>
+    <td width="50%" valign="top">
+      <h3>Analytics & Fabric</h3>
+      <p>Power BI reporting with complex DAX and financial logic, and Microsoft Fabric solutions: Lakehouse and Warehouse, Dataflows Gen2 / Data Factory pipelines, semantic models and Direct Lake on OneLake.</p>
+      <img src="https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=black" />
+      <img src="https://img.shields.io/badge/Microsoft_Fabric-0078D4?style=flat-square&logo=microsoft&logoColor=white" />
+      <img src="https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white" />
     </td>
   </tr>
 </table>
 
 ---
 
-### 💼 High-impact Portfolio
+## Certifications
 
-<table border="0">
-  <tr>
-    <td width="33%" align="center">
-      <a href="https://www.entreprisesolacouverture.fr">
-        <img src="https://img.shields.io/badge/Entreprise_SOLA-000?style=for-the-badge&logo=next.js&logoColor=white"/>
-      </a><br/>
-      <a href="https://www.entreprisesolacouverture.fr"><b>Production Website</b></a><br/>
-      <i>Next.js 15 SSR architecture with<br/>premium SEO & Lead systems.</i>
-    </td>
-    <td width="33%" align="center">
-      <img src="https://img.shields.io/badge/Enterprise_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black"/><br/>
-      <b>Analytics Dashboards</b><br/>
-      <i>PL-300 certified reporting with<br/>complex DAX & Financial logic.</i>
-    </td>
-    <td width="33%" align="center">
-      <img src="https://img.shields.io/badge/Security_SOC-red?style=for-the-badge&logo=fortinet&logoColor=white"/><br/>
-      <b>Automated Monitoring</b><br/>
-      <i>Log analysis engines and<br/>Python-based alert systems.</i>
-    </td>
-  </tr>
-  <tr>
-    <td width="33%" align="center">
-      <a href="https://github.com/BaslyGaith/soc-automation-projects">
-        <img src="https://img.shields.io/badge/AutoSOC_User-1F2937?style=for-the-badge&logo=python&logoColor=white"/>
-      </a><br/>
-      <a href="https://github.com/BaslyGaith/soc-automation-projects"><b>SOC Alert Automation</b></a><br/>
-      <i>Alert triage, screenshots, Jira tickets<br/>& team notifications, 24/7.</i>
-    </td>
-    <td width="33%" align="center">
-      <a href="https://github.com/BaslyGaith/soc-automation-projects">
-        <img src="https://img.shields.io/badge/AutoRapport-1F2937?style=for-the-badge&logo=jira&logoColor=white"/>
-      </a><br/>
-      <a href="https://github.com/BaslyGaith/soc-automation-projects"><b>Incident Reporting</b></a><br/>
-      <i>Daily, weekly & yearly incident<br/>reports generated from Jira.</i>
-    </td>
-    <td width="33%" align="center">
-      <img src="https://img.shields.io/badge/Microsoft_Fabric-0078D4?style=for-the-badge&logo=microsoft&logoColor=white"/><br/>
-      <b>Fabric Analytics</b><br/>
-      <i>DP-600 certified: Lakehouse, pipelines<br/>& semantic models on OneLake.</i>
-    </td>
-  </tr>
-</table>
+| Certification | Issuer | Status |
+|---|---|---|
+| [**DP-600: Fabric Analytics Engineer Associate**](https://learn.microsoft.com/api/credentials/share/fr-fr/MohamedGaithBASLY-4589/4836E950DFF61900) | Microsoft | ✅ Certified, Aug 2026 · [verify](https://learn.microsoft.com/api/credentials/share/fr-fr/MohamedGaithBASLY-4589/4836E950DFF61900) |
+| **PL-300: Power BI Data Analyst Associate** | Microsoft | ✅ Certified |
+| **DELF B2** (French) | France Éducation International | ✅ Certified |
 
 ---
 
-### 📈 GitHub Stats & Engineering Activity
+## Tech stack
+
+| Area | Tools |
+|---|---|
+| **Data & BI** | ![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=black) ![Fabric](https://img.shields.io/badge/Microsoft_Fabric-0078D4?style=flat-square&logo=microsoft&logoColor=white) ![Tableau](https://img.shields.io/badge/Tableau-E97627?style=flat-square&logo=tableau&logoColor=white) ![Oracle](https://img.shields.io/badge/Oracle-F80000?style=flat-square&logo=oracle&logoColor=white) ![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white) |
+| **Security & Ops** | ![Datadog](https://img.shields.io/badge/Datadog-632CA6?style=flat-square&logo=datadog&logoColor=white) ![Nagios](https://img.shields.io/badge/Nagios-000000?style=flat-square&logo=nagios&logoColor=white) ![CrowdStrike](https://img.shields.io/badge/CrowdStrike_Falcon-E01F3D?style=flat-square&logoColor=white) ![Defender](https://img.shields.io/badge/Microsoft_Defender-0078D4?style=flat-square&logo=microsoft&logoColor=white) ![Entra ID](https://img.shields.io/badge/Entra_ID-0078D4?style=flat-square&logo=microsoftazure&logoColor=white) ![Jira](https://img.shields.io/badge/Jira-0052CC?style=flat-square&logo=jira&logoColor=white) |
+| **Automation** | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white) ![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=flat-square&logo=playwright&logoColor=white) ![Selenium](https://img.shields.io/badge/Selenium-43B02A?style=flat-square&logo=selenium&logoColor=white) ![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=flat-square&logo=powershell&logoColor=white) ![Power Automate](https://img.shields.io/badge/Power_Automate-0066FF?style=flat-square&logo=powerautomate&logoColor=white) |
+| **Development** | ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![Angular](https://img.shields.io/badge/Angular-DD0031?style=flat-square&logo=angular&logoColor=white) ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white) ![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white) |
+| **Cloud & Tools** | ![Azure](https://img.shields.io/badge/Azure-0078D4?style=flat-square&logo=microsoftazure&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black) ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) |
+
+---
+
+## GitHub activity
 
 <div align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=BaslyGaith&theme=dark" width="400px" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=BaslyGaith&theme=dark" width="400px" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=BaslyGaith&theme=github_dark" width="49%" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=BaslyGaith&theme=github_dark" width="49%" />
 </div>
 
 ---
 
-### 📫 Secure Channel
+## Contact
 
-<p align="left">
-  <a href="mailto:mohamedgaithb@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-  <a href="mailto:mohamedgaith.basly@esprit.tn"><img src="https://img.shields.io/badge/ESPRIT-004B91?style=for-the-badge" /></a>
-  <a href="https://www.linkedin.com/in/mohamed-gaith-basly/fr/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-</p>
+[![Email](https://img.shields.io/badge/mohamedgaithb@gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:mohamedgaithb@gmail.com)
+[![ESPRIT](https://img.shields.io/badge/ESPRIT-004B91?style=flat-square)](mailto:mohamedgaith.basly@esprit.tn)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mohamed-gaith-basly/fr/)
 
----
-<div align="center">
-  <i>"Transforming Complex Data into Secure Intelligence"</i>
-</div>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0078D4,100:0F172A&height=90&section=footer" width="100%" />
