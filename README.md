@@ -1,6 +1,10 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,100:0078D4&height=170&section=header&text=Mohamed%20Gaith%20Basly&fontSize=40&fontColor=ffffff&fontAlignY=38&desc=Information%20Systems%20Engineer%20%C2%B7%20SOC%20Automation%20%C2%B7%20Data%20%26%20Analytics&descSize=16&descAlignY=60" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,100:0078D4&height=110&section=header" width="100%" />
+
+# Mohamed Gaith Basly
+
+### Information Systems Engineer · SOC Automation · Data & Analytics
 
 *Turning security alerts and business data into reliable, automated decisions.*
 
