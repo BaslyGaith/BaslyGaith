@@ -9,7 +9,7 @@
 *Turning security alerts and business data into reliable, automated decisions.*
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mohamed-gaith-basly/fr/)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mohamedgaithb@gmail.com)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mgabasly@gmail.com)
 [![Microsoft Learn](https://img.shields.io/badge/DP--600_Certified-0078D4?style=for-the-badge&logo=microsoft&logoColor=white)](https://learn.microsoft.com/api/credentials/share/fr-fr/MohamedGaithBASLY-4589/4836E950DFF61900)
 
 </div>
@@ -99,7 +99,7 @@
 
 ## Contact
 
-[![Email](https://img.shields.io/badge/mohamedgaithb@gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:mohamedgaithb@gmail.com)
+[![Email](https://img.shields.io/badge/mgabasly@gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:mgabasly@gmail.com)
 [![ESPRIT](https://img.shields.io/badge/ESPRIT-004B91?style=flat-square)](mailto:mohamedgaith.basly@esprit.tn)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mohamed-gaith-basly/fr/)
 
